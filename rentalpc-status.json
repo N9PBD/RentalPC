@@ -3,17 +3,17 @@
     "consecutive_successful_missing_observations": 0,
     "error_stage": null,
     "healthy": true,
-    "last_attempt_at": "2026-12-01T11:30:01.176772Z",
-    "last_success_at": "2026-12-01T11:30:02.652062Z",
-    "marketplace_last_observed_at": "2026-12-01T11:30:02.652062Z",
+    "last_attempt_at": "2026-12-01T11:59:58.052301Z",
+    "last_success_at": "2026-12-01T11:59:59.550250Z",
+    "marketplace_last_observed_at": "2026-12-01T11:59:59.550250Z",
     "marketplace_ok": true,
     "marketplace_stale": false,
     "my_servers_ok": true,
-    "server_last_observed_at": "2026-12-01T11:30:02.652062Z",
+    "server_last_observed_at": "2026-12-01T11:59:59.550250Z",
     "server_present_in_last_successful_response": true,
     "server_state_stale": false
   },
-  "generated_at": "2026-12-01T11:30:02.652062Z",
+  "generated_at": "2026-12-01T11:59:59.550250Z",
   "manual_contract_history": [
     {
       "applicability": "historical_only",
@@ -27,11 +27,11 @@
   ],
   "observed_history": {
     "coverage_24h_pct": 100,
-    "coverage_30d_pct": 95.2778,
-    "coverage_7d_pct": 99.7024,
-    "covered_slots_24h": 49,
-    "covered_slots_30d": 1372,
-    "covered_slots_7d": 335,
+    "coverage_30d_pct": 95.2083,
+    "coverage_7d_pct": 99.4048,
+    "covered_slots_24h": 48,
+    "covered_slots_30d": 1371,
+    "covered_slots_7d": 334,
     "expected_samples_24h": 48,
     "expected_samples_30d": 1440,
     "expected_samples_7d": 336,
@@ -45,12 +45,12 @@
     "uptime_30d_pct": 99.9273,
     "uptime_7d_pct": 100.0,
     "utilization_24h_pct": 6.1224,
-    "utilization_30d_pct": 86.7733,
-    "utilization_7d_pct": 69.0476
+    "utilization_30d_pct": 86.7006,
+    "utilization_7d_pct": 68.75
   },
   "recent_activity": {
     "continuity_basis": "unavailable",
-    "current_observed_idle_seconds": 41399,
+    "current_observed_idle_seconds": 43196,
     "current_observed_rental_seconds": null,
     "last_idle_period_seconds": 73799,
     "last_rental_ended_detected_at": "2026-12-01T00:00:03.128466Z",
@@ -78,22 +78,22 @@
       "max_usd_day": 50.0,
       "median_usd_day": 10.94,
       "min_usd_day": 4.99,
-      "p25_usd_day": 9.0,
+      "p25_usd_day": 8.5,
       "p75_usd_day": 15.0
     },
-    "available_hosts": 86,
+    "available_hosts": 87,
     "available_spot_median_usd_day": 10.94,
     "cohort": "1x RTX 4090",
     "rentalpc_on_demand_percentile": 32.89473684210526,
     "rentalpc_on_demand_usd_day_at_comparison": 7.5,
     "rented_host_current_ask": {
       "max_usd_day": 13.94,
-      "median_usd_day": 6.074999999999999,
+      "median_usd_day": 6.05,
       "min_usd_day": 4.99,
-      "p25_usd_day": 5.675,
-      "p75_usd_day": 6.8125
+      "p25_usd_day": 5.65,
+      "p75_usd_day": 7.21
     },
-    "rented_hosts": 28,
+    "rented_hosts": 27,
     "total_peer_servers": 114
   },
   "schema_version": 2
