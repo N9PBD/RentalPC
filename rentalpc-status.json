@@ -3,17 +3,17 @@
     "consecutive_successful_missing_observations": 0,
     "error_stage": null,
     "healthy": true,
-    "last_attempt_at": "2026-12-04T03:30:01.113212Z",
-    "last_success_at": "2026-12-04T03:30:03.698475Z",
-    "marketplace_last_observed_at": "2026-12-04T03:30:03.698475Z",
+    "last_attempt_at": "2026-12-04T04:00:01.176270Z",
+    "last_success_at": "2026-12-04T04:00:03.555263Z",
+    "marketplace_last_observed_at": "2026-12-04T04:00:03.555263Z",
     "marketplace_ok": true,
     "marketplace_stale": false,
     "my_servers_ok": true,
-    "server_last_observed_at": "2026-12-04T03:30:03.698475Z",
+    "server_last_observed_at": "2026-12-04T04:00:03.555263Z",
     "server_present_in_last_successful_response": true,
     "server_state_stale": false
   },
-  "generated_at": "2026-12-04T03:30:03.698475Z",
+  "generated_at": "2026-12-04T04:00:03.555263Z",
   "manual_contract_history": [
     {
       "applicability": "historical_only",
@@ -44,14 +44,14 @@
     "uptime_24h_pct": 100.0,
     "uptime_30d_pct": 99.9274,
     "uptime_7d_pct": 100.0,
-    "utilization_24h_pct": 16.6667,
+    "utilization_24h_pct": 18.75,
     "utilization_30d_pct": 81.3498,
     "utilization_7d_pct": 48.9552
   },
   "recent_activity": {
     "continuity_basis": "sampled",
     "current_observed_idle_seconds": null,
-    "current_observed_rental_seconds": 0,
+    "current_observed_rental_seconds": 1799,
     "last_idle_period_seconds": 30600,
     "last_rental_ended_detected_at": "2026-12-03T19:00:02.702057Z",
     "last_rental_started_detected_at": "2026-12-04T03:30:03.698475Z",
@@ -62,11 +62,11 @@
       "continuity_known": false,
       "detected_start_at": null,
       "evidence": {
-        "config_observed_at": "2026-12-04T03:30:03.698338Z",
+        "config_observed_at": "2026-12-04T04:00:03.555180Z",
         "contract_duration_seconds": null,
         "contract_id_available": false,
         "identity_status": "unavailable",
-        "observed_at": "2026-12-04T03:30:01.626678Z",
+        "observed_at": "2026-12-04T04:00:01.809021Z",
         "price_reason": "verified",
         "stale": false,
         "type_confidence": "verified",
@@ -98,7 +98,7 @@
     "available_current_ask": {
       "max_usd_day": 50.0,
       "median_usd_day": 10.965,
-      "min_usd_day": 5.0,
+      "min_usd_day": 5.2,
       "p25_usd_day": 10.0,
       "p75_usd_day": 15.0
     },
