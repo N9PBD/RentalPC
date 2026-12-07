@@ -3,17 +3,17 @@
     "consecutive_successful_missing_observations": 0,
     "error_stage": null,
     "healthy": true,
-    "last_attempt_at": "2026-12-07T14:00:01.044162Z",
-    "last_success_at": "2026-12-07T14:00:03.417104Z",
-    "marketplace_last_observed_at": "2026-12-07T14:00:03.417104Z",
+    "last_attempt_at": "2026-12-07T14:30:01.053125Z",
+    "last_success_at": "2026-12-07T14:30:03.631894Z",
+    "marketplace_last_observed_at": "2026-12-07T14:30:03.631894Z",
     "marketplace_ok": true,
     "marketplace_stale": false,
     "my_servers_ok": true,
-    "server_last_observed_at": "2026-12-07T14:00:03.417104Z",
+    "server_last_observed_at": "2026-12-07T14:30:03.631894Z",
     "server_present_in_last_successful_response": true,
     "server_state_stale": false
   },
-  "generated_at": "2026-12-07T14:00:03.417104Z",
+  "generated_at": "2026-12-07T14:30:03.631894Z",
   "manual_contract_history": [
     {
       "applicability": "historical_only",
@@ -46,12 +46,12 @@
     "uptime_7d_pct": 100.0,
     "utilization_24h_pct": 100.0,
     "utilization_30d_pct": 82.0531,
-    "utilization_7d_pct": 57.4405
+    "utilization_7d_pct": 57.7381
   },
   "recent_activity": {
     "continuity_basis": "sampled",
     "current_observed_idle_seconds": null,
-    "current_observed_rental_seconds": 145799,
+    "current_observed_rental_seconds": 147600,
     "last_idle_period_seconds": 12600,
     "last_rental_ended_detected_at": "2026-12-05T18:00:03.167150Z",
     "last_rental_started_detected_at": "2026-12-05T21:30:03.625973Z",
@@ -62,11 +62,11 @@
       "continuity_known": false,
       "detected_start_at": null,
       "evidence": {
-        "config_observed_at": "2026-12-07T14:00:03.417018Z",
+        "config_observed_at": "2026-12-07T14:30:03.631773Z",
         "contract_duration_seconds": null,
         "contract_id_available": false,
         "identity_status": "unavailable",
-        "observed_at": "2026-12-07T14:00:01.281387Z",
+        "observed_at": "2026-12-07T14:30:01.336627Z",
         "price_reason": "verified",
         "stale": false,
         "type_confidence": "verified",
