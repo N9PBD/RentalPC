@@ -3,17 +3,17 @@
     "consecutive_successful_missing_observations": 0,
     "error_stage": null,
     "healthy": true,
-    "last_attempt_at": "2026-12-07T06:00:01.114512Z",
-    "last_success_at": "2026-12-07T06:00:03.571422Z",
-    "marketplace_last_observed_at": "2026-12-07T06:00:03.571422Z",
+    "last_attempt_at": "2026-12-07T06:30:01.049494Z",
+    "last_success_at": "2026-12-07T06:30:03.503092Z",
+    "marketplace_last_observed_at": "2026-12-07T06:30:03.503092Z",
     "marketplace_ok": true,
     "marketplace_stale": false,
     "my_servers_ok": true,
-    "server_last_observed_at": "2026-12-07T06:00:03.571422Z",
+    "server_last_observed_at": "2026-12-07T06:30:03.503092Z",
     "server_present_in_last_successful_response": true,
     "server_state_stale": false
   },
-  "generated_at": "2026-12-07T06:00:03.571422Z",
+  "generated_at": "2026-12-07T06:30:03.503092Z",
   "manual_contract_history": [
     {
       "applicability": "historical_only",
@@ -46,12 +46,12 @@
     "uptime_7d_pct": 100.0,
     "utilization_24h_pct": 100.0,
     "utilization_30d_pct": 81.9095,
-    "utilization_7d_pct": 52.6786
+    "utilization_7d_pct": 52.9762
   },
   "recent_activity": {
     "continuity_basis": "sampled",
     "current_observed_idle_seconds": null,
-    "current_observed_rental_seconds": 116999,
+    "current_observed_rental_seconds": 118799,
     "last_idle_period_seconds": 12600,
     "last_rental_ended_detected_at": "2026-12-05T18:00:03.167150Z",
     "last_rental_started_detected_at": "2026-12-05T21:30:03.625973Z",
@@ -62,11 +62,11 @@
       "continuity_known": false,
       "detected_start_at": null,
       "evidence": {
-        "config_observed_at": "2026-12-07T06:00:03.571348Z",
+        "config_observed_at": "2026-12-07T06:30:03.503015Z",
         "contract_duration_seconds": null,
         "contract_id_available": false,
         "identity_status": "unavailable",
-        "observed_at": "2026-12-07T06:00:01.364083Z",
+        "observed_at": "2026-12-07T06:30:01.347508Z",
         "price_reason": "verified",
         "stale": false,
         "type_confidence": "verified",
@@ -99,7 +99,7 @@
       "max_usd_day": 59.0,
       "median_usd_day": 10.94,
       "min_usd_day": 4.0,
-      "p25_usd_day": 8.412500000000001,
+      "p25_usd_day": 8.0,
       "p75_usd_day": 15.0
     },
     "available_hosts": 80,
