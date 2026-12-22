@@ -3,17 +3,17 @@
     "consecutive_successful_missing_observations": 0,
     "error_stage": null,
     "healthy": true,
-    "last_attempt_at": "2026-12-22T00:00:00.743228Z",
-    "last_success_at": "2026-12-22T00:00:02.250807Z",
-    "marketplace_last_observed_at": "2026-12-22T00:00:02.250807Z",
+    "last_attempt_at": "2026-12-22T00:30:00.732341Z",
+    "last_success_at": "2026-12-22T00:30:02.328010Z",
+    "marketplace_last_observed_at": "2026-12-22T00:30:02.328010Z",
     "marketplace_ok": true,
     "marketplace_stale": false,
     "my_servers_ok": true,
-    "server_last_observed_at": "2026-12-22T00:00:02.250807Z",
+    "server_last_observed_at": "2026-12-22T00:30:02.328010Z",
     "server_present_in_last_successful_response": true,
     "server_state_stale": false
   },
-  "generated_at": "2026-12-22T00:00:02.250807Z",
+  "generated_at": "2026-12-22T00:30:02.328010Z",
   "manual_contract_history": [
     {
       "applicability": "historical_only",
@@ -44,13 +44,13 @@
     "uptime_24h_pct": 100.0,
     "uptime_30d_pct": 99.9301,
     "uptime_7d_pct": 100.0,
-    "utilization_24h_pct": 77.551,
-    "utilization_30d_pct": 78.2517,
-    "utilization_7d_pct": 96.7359
+    "utilization_24h_pct": 75.5102,
+    "utilization_30d_pct": 78.1818,
+    "utilization_7d_pct": 96.4392
   },
   "recent_activity": {
     "continuity_basis": "unavailable",
-    "current_observed_idle_seconds": 17999,
+    "current_observed_idle_seconds": 19800,
     "current_observed_rental_seconds": null,
     "last_idle_period_seconds": 1799,
     "last_rental_ended_detected_at": "2026-12-21T19:00:02.257016Z",
