@@ -3,17 +3,17 @@
     "consecutive_successful_missing_observations": 0,
     "error_stage": null,
     "healthy": true,
-    "last_attempt_at": "2026-12-25T17:30:00.739438Z",
-    "last_success_at": "2026-12-25T17:30:02.138963Z",
-    "marketplace_last_observed_at": "2026-12-25T17:30:02.138963Z",
+    "last_attempt_at": "2026-12-25T18:00:00.357731Z",
+    "last_success_at": "2026-12-25T18:00:01.797615Z",
+    "marketplace_last_observed_at": "2026-12-25T18:00:01.797615Z",
     "marketplace_ok": true,
     "marketplace_stale": false,
     "my_servers_ok": true,
-    "server_last_observed_at": "2026-12-25T17:30:02.138963Z",
+    "server_last_observed_at": "2026-12-25T18:00:01.797615Z",
     "server_present_in_last_successful_response": true,
     "server_state_stale": false
   },
-  "generated_at": "2026-12-25T17:30:02.138963Z",
+  "generated_at": "2026-12-25T18:00:01.797615Z",
   "manual_contract_history": [
     {
       "applicability": "historical_only",
@@ -45,12 +45,12 @@
     "uptime_30d_pct": 100.0,
     "uptime_7d_pct": 100.0,
     "utilization_24h_pct": 63.2653,
-    "utilization_30d_pct": 72.8284,
-    "utilization_7d_pct": 70.6231
+    "utilization_30d_pct": 72.7589,
+    "utilization_7d_pct": 70.3264
   },
   "recent_activity": {
     "continuity_basis": "unavailable",
-    "current_observed_idle_seconds": 12599,
+    "current_observed_idle_seconds": 14399,
     "current_observed_rental_seconds": null,
     "last_idle_period_seconds": 1801,
     "last_rental_ended_detected_at": "2026-12-25T14:00:02.142019Z",
@@ -77,24 +77,24 @@
     "available_current_ask": {
       "max_usd_day": 20.0,
       "median_usd_day": 10.94,
-      "min_usd_day": 4.35,
+      "min_usd_day": 4.4,
       "p25_usd_day": 7.0,
-      "p75_usd_day": 13.0
+      "p75_usd_day": 15.0
     },
     "available_hosts": 93,
-    "available_spot_median_usd_day": 10.44,
+    "available_spot_median_usd_day": 10.94,
     "cohort": "1x RTX 4090",
-    "rentalpc_on_demand_percentile": 47.24409448818898,
+    "rentalpc_on_demand_percentile": 46.875,
     "rentalpc_on_demand_usd_day_at_comparison": 7.5,
     "rented_host_current_ask": {
       "max_usd_day": 12.5,
-      "median_usd_day": 5.75,
+      "median_usd_day": 5.6,
       "min_usd_day": 1.5,
-      "p25_usd_day": 4.8475,
-      "p75_usd_day": 6.4675
+      "p25_usd_day": 4.8,
+      "p75_usd_day": 6.445
     },
-    "rented_hosts": 34,
-    "total_peer_servers": 127
+    "rented_hosts": 35,
+    "total_peer_servers": 128
   },
   "schema_version": 2
 }
