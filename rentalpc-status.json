@@ -3,17 +3,17 @@
     "consecutive_successful_missing_observations": 0,
     "error_stage": null,
     "healthy": true,
-    "last_attempt_at": "2026-12-30T16:00:00.744812Z",
-    "last_success_at": "2026-12-30T16:00:03.068853Z",
-    "marketplace_last_observed_at": "2026-12-30T16:00:03.068853Z",
+    "last_attempt_at": "2026-12-30T16:30:00.741391Z",
+    "last_success_at": "2026-12-30T16:30:03.239429Z",
+    "marketplace_last_observed_at": "2026-12-30T16:30:03.239429Z",
     "marketplace_ok": true,
     "marketplace_stale": false,
     "my_servers_ok": true,
-    "server_last_observed_at": "2026-12-30T16:00:03.068853Z",
+    "server_last_observed_at": "2026-12-30T16:30:03.239429Z",
     "server_present_in_last_successful_response": true,
     "server_state_stale": false
   },
-  "generated_at": "2026-12-30T16:00:03.068853Z",
+  "generated_at": "2026-12-30T16:30:03.239429Z",
   "manual_contract_history": [
     {
       "applicability": "historical_only",
@@ -45,13 +45,13 @@
     "uptime_30d_pct": 100.0,
     "uptime_7d_pct": 100.0,
     "utilization_24h_pct": 100.0,
-    "utilization_30d_pct": 75.0521,
-    "utilization_7d_pct": 73.8095
+    "utilization_30d_pct": 75.1216,
+    "utilization_7d_pct": 74.1071
   },
   "recent_activity": {
     "continuity_basis": "sampled",
     "current_observed_idle_seconds": null,
-    "current_observed_rental_seconds": 322199,
+    "current_observed_rental_seconds": 323999,
     "last_idle_period_seconds": 39600,
     "last_rental_ended_detected_at": "2026-12-26T11:30:02.566268Z",
     "last_rental_started_detected_at": "2026-12-26T22:30:03.437764Z",
@@ -62,11 +62,11 @@
       "continuity_known": false,
       "detected_start_at": null,
       "evidence": {
-        "config_observed_at": "2026-12-30T16:00:03.068772Z",
+        "config_observed_at": "2026-12-30T16:30:03.239327Z",
         "contract_duration_seconds": null,
         "contract_id_available": false,
         "identity_status": "unavailable",
-        "observed_at": "2026-12-30T16:00:01.064701Z",
+        "observed_at": "2026-12-30T16:30:01.156934Z",
         "price_reason": "verified",
         "stale": false,
         "type_confidence": "verified",
